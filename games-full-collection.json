@@ -1,0 +1,1147 @@
+[
+    {
+        "id": "twenty-nine-29",
+        "category": "Strategy & Trick-Taking",
+        "title": "Twenty-Nine (29)",
+        "origin": "South Asia/India",
+        "players": "4 (in partnerships)",
+        "deck": "32 cards (J, 9, A, 10, K, Q, 8, 7)",
+        "summary": "A highly mathematical bidding game where the Jack and the 9 are the highest-ranking cards.",
+        "rules": {
+            "objective": "Score a total of 29 points over the course of the game by capturing specific high-value cards in tricks.",
+            "setup": [
+                "Players sit opposite their partners to form two teams of two.",
+                "Use a stripped 32-card deck consisting of J, 9, A, 10, K, Q, 8, and 7 of each suit.",
+                "The dealer shuffles and deals exactly 4 cards to each player to begin the bidding phase."
+            ],
+            "gameplay": [
+                "Players examine their 4 cards and bid for the right to choose the trump suit. Bids range from a minimum of 15 to a maximum of 29.",
+                "The highest bidder secretly chooses the trump suit and places a card of that suit face down on the table.",
+                "The dealer then deals the remaining 4 cards to each player so everyone has an 8-card hand.",
+                "The player to the left of the dealer leads the first trick. Other players must follow suit if they hold it.",
+                "If a player cannot follow suit, they may ask to reveal the hidden trump card and then play a trump card to win the trick.",
+                "The highest card of the led suit, or the highest trump card played, wins the trick. The winner leads the next trick."
+            ],
+            "winning": "Points are tallied based on captured cards: Jacks (3), Nines (2), Aces (1), Tens (1). The bidding team wins the round if they reach or exceed their bid amount.",
+            "walkthrough": [
+                "Four players split into two partnerships using the 32-card stripped deck. The dealer deals 4 cards to each player.",
+                "Looking at his 4 cards (two strong Diamonds among them), Vikram bids 20. His opponent counters with 21, and Vikram raises to 23 before everyone else passes.",
+                "Vikram secretly chooses Diamonds as trump and sets aside a face-down trump card. The dealer then deals the remaining 4 cards to everyone, filling every hand to 8 cards.",
+                "The player to the dealer's left leads a Club; players follow suit where possible.",
+                "Later, a player with no Clubs left chooses to call for the hidden trump card to be revealed so they can trump the trick with a Diamond.",
+                "After all 8 tricks are played, Vikram's team tallies the point cards they captured (Jacks worth 3, Nines worth 2, Aces and Tens worth 1 each). They needed 23 points and captured 25 \u2014 successfully making their bid."
+            ]
+        }
+    },
+    {
+        "id": "court-piece-rang-sirs",
+        "category": "Strategy & Trick-Taking",
+        "title": "Court Piece (Rang / Sirs)",
+        "origin": "India / Middle East",
+        "players": "4 (in partnerships)",
+        "deck": "Standard 52-card",
+        "summary": "A classic trick-taking game where the 'trump-caller' has a major advantage.",
+        "rules": {
+            "objective": "Win the majority of the 13 tricks in a round to score points, or win the first 7 tricks consecutively to achieve a sweeping victory called a 'Court'.",
+            "setup": [
+                "Form two teams of two, with partners sitting across from each other.",
+                "Use a standard 52-card deck. The dealer deals 5 cards to each player in the first batch."
+            ],
+            "gameplay": [
+                "The designated 'trump caller' (usually the player to the dealer's right) looks at their first 5 cards and declares the trump suit (Rang).",
+                "Once trump is declared, the dealer deals the remaining cards in batches of 4 so that every player has 13 cards.",
+                "The trump-caller leads the first trick. Players must follow suit if possible.",
+                "The highest card of the lead suit, or the highest trump card, wins the trick.",
+                "The winner of a trick collects the cards and leads the next trick."
+            ],
+            "winning": "The team that wins 7 or more tricks out of the 13 wins the round. If the defending team fails to win a single trick in the first 7, the calling team scores a 'Court'.",
+            "walkthrough": [
+                "Four players form two partnerships. The dealer deals the first batch of 5 cards to each player.",
+                "The trump-caller, sitting to the dealer's right, checks his 5 cards and declares Clubs as Rang (trump).",
+                "The dealer finishes dealing the rest of the deck in batches of 4 until everyone holds 13 cards.",
+                "The trump-caller leads the first trick with the Ace of Hearts. Everyone follows suit if they can; a player short on Hearts trumps in with a Club to steal the trick.",
+                "Tricks are won and led in succession. By the 7th trick, the calling team has already won 7 straight tricks without losing one \u2014 a 'Court' \u2014 an immediate sweeping win for their side.",
+                "Had they not swept, the round would have continued through all 13 tricks, with the team winning 7 or more taking the round."
+            ]
+        }
+    },
+    {
+        "id": "call-break-lakdi",
+        "category": "Strategy & Trick-Taking",
+        "title": "Call Break (Lakdi)",
+        "origin": "South Asia",
+        "players": "4",
+        "deck": "Standard 52-card",
+        "summary": "Spades are always trump. Players bid on how many tricks they will win.",
+        "rules": {
+            "objective": "Accurately predict and bid on the exact number of tricks you will win in a round to score positive points.",
+            "setup": [
+                "Players compete individually. Spades are the permanent trump suit.",
+                "The dealer deals all 52 cards so each player has 13 cards."
+            ],
+            "gameplay": [
+                "Starting to the dealer's right, each player evaluates their hand and bids the number of tricks they believe they can win (minimum bid is 1).",
+                "The player to the dealer's right leads the first trick by playing a card.",
+                "Players must follow the lead suit. If they do not have a card in that suit, they must play a Spade (trump) to win the trick, or discard another suit if they lack Spades.",
+                "The highest Spade, or the highest card of the led suit if no Spades are played, wins the trick."
+            ],
+            "winning": "If you win at least the number of tricks you bid, you score that number (extra tricks count as 0.1 points). If you win fewer tricks than you bid, your entire bid amount is deducted from your score.",
+            "walkthrough": [
+                "Four players compete individually, each dealt 13 cards from a full deck, with Spades permanently trump.",
+                "Starting from the dealer's right, each player privately bids how many of the 13 tricks they expect to win. Riya, holding four Spades and two Aces, bids 4.",
+                "The player to the dealer's right leads the first card, a 9 of Diamonds. Players follow suit; anyone void in Diamonds must play a Spade to win the trick, or discard if they hold no Spades either.",
+                "The trick is won by the highest Spade played, or by the highest Diamond if no one trumped.",
+                "After 13 tricks, Riya has won exactly 4 tricks, matching her bid, so she scores 4 points. Another player who bid 3 but only won 2 tricks loses 3 points as a penalty.",
+                "Scores accumulate across several hands until a target score or number of hands is reached, and the highest total wins."
+            ]
+        }
+    },
+    {
+        "id": "mendicot-dehla-pakad",
+        "category": "Strategy & Trick-Taking",
+        "title": "Mendicot (Dehla Pakad)",
+        "origin": "India",
+        "players": "4 (in partnerships)",
+        "deck": "Standard 52-card",
+        "summary": "The entire focus of the game is capturing the four '10' cards (Dehlas).",
+        "rules": {
+            "objective": "Capture tricks that contain the four '10' cards (Dehlas) to win the hand.",
+            "setup": [
+                "Form two teams of two.",
+                "The dealer deals 13 cards to all 4 players.",
+                "A trump suit is established (methods vary regionally, often based on the first trick where a player cannot follow suit)."
+            ],
+            "gameplay": [
+                "The player to the dealer's right leads the first trick.",
+                "Players must follow the lead suit. The highest card of the lead suit, or the highest trump, wins the trick.",
+                "Players aggressively try to win tricks that contain any of the four 10s."
+            ],
+            "winning": "If a team captures 3 or 4 of the tens, they instantly win the hand. If the tens are split 2-2, the team that won the majority of the 13 tricks wins.",
+            "walkthrough": [
+                "Two teams of two are dealt 13 cards each from a full deck. Trump is set by regional convention (often the suit of the first card a player can't follow).",
+                "The player to the dealer's right leads the first trick; everyone follows suit if possible, and the highest card of that suit \u2014 or the highest trump \u2014 takes the trick.",
+                "On the third trick, a player wins a trick containing one of the four 10s (Dehlas) \u2014 a valuable capture for their team.",
+                "Players aggressively try to force or grab tricks whenever a 10 might be in play, sometimes sacrificing a strong card just to make sure the opposing team doesn't collect a Dehla.",
+                "By the end of the hand, one team has captured 3 of the 4 tens \u2014 an instant win for their side regardless of how many total tricks each team won.",
+                "If the tens had split 2-2 between teams instead, the team that won the majority of the 13 tricks overall would take the hand."
+            ]
+        }
+    },
+    {
+        "id": "teen-patti-indian-poker",
+        "category": "Casino & Betting",
+        "title": "Teen Patti (Indian Poker)",
+        "origin": "India",
+        "players": "3-6",
+        "deck": "Standard 52-card",
+        "summary": "The undisputed king of Indian card games, heavily played during Diwali.",
+        "rules": {
+            "objective": "Have the highest-ranking 3-card hand at showdown or force all other players to fold to win the pot.",
+            "setup": [
+                "Every player contributes a pre-agreed minimum bet (the 'boot' or 'ante') to the center pot.",
+                "The dealer deals 3 cards face down to each player."
+            ],
+            "gameplay": [
+                "Players take turns betting in a clockwise direction.",
+                "You can choose to play 'Blind' (without looking at your cards) or 'Seen' (looking at your cards, which requires you to bet double the blind amount).",
+                "Players can call (match the current bet), raise (increase the bet), or fold (drop out of the hand).",
+                "Betting continues until all but one player folds, or until two players remain and one pays for a 'Showdown'."
+            ],
+            "winning": "At a showdown, the highest hand wins. Rankings are: Trail/Trio (Three of a kind) > Pure Sequence (Straight Flush) > Sequence (Straight) > Color (Flush) > Pair > High Card.",
+            "walkthrough": [
+                "Five friends each ante a fixed 'boot' into the pot. The dealer deals 3 face-down cards to each player.",
+                "Amit chooses to play Blind, betting without looking at his cards to keep his bet lower and put pressure on the table.",
+                "Priya looks at her cards (playing Seen) and sees a strong pair \u2014 she raises, matching double the current blind bet as required.",
+                "Betting goes around the table clockwise; two players fold rather than match the rising bet.",
+                "Down to two players, one pays extra to force a Showdown. Priya reveals a Pure Sequence, beating her opponent's simple Pair.",
+                "Priya wins the entire pot; hand rankings run Trail > Pure Sequence > Sequence > Color > Pair > High Card."
+            ]
+        }
+    },
+    {
+        "id": "andar-bahar-katti",
+        "category": "Casino & Betting",
+        "title": "Andar Bahar (Katti)",
+        "origin": "India",
+        "players": "Any number vs Dealer",
+        "deck": "Standard 52-card",
+        "summary": "A pure game of chance that is incredibly fast-paced.",
+        "rules": {
+            "objective": "Correctly bet on which side (Andar or Bahar) a card matching the central House card will appear.",
+            "setup": [
+                "The dealer shuffles the deck and reveals a single card face up in the middle of the table. This is the Joker or House card.",
+                "Players place their wagers on either the 'Andar' (Left/Inside) zone or the 'Bahar' (Right/Outside) zone."
+            ],
+            "gameplay": [
+                "Once all bets are placed, the dealer begins dealing cards one by one from the deck.",
+                "The dealer alternates placing one card face up on the Andar side, and one card face up on the Bahar side.",
+                "The dealing continues rapidly until a card is dealt that matches the exact rank of the House card."
+            ],
+            "winning": "The side that receives the matching card wins. Players who bet on that side receive a 1:1 payout, while losing bets are collected by the dealer.",
+            "walkthrough": [
+                "The dealer reveals a single House card face up \u2014 say, the 7 of Clubs.",
+                "Players place chips on either the Andar (Inside) or Bahar (Outside) betting zone before any further cards are dealt.",
+                "The dealer starts dealing one card face up to Andar, then one to Bahar, alternating back and forth.",
+                "Card after card falls with no match: 3, Jack, 9, Queen...",
+                "On the sixth card, a 7 of Hearts lands on the Bahar side \u2014 matching the House card's rank.",
+                "Everyone who bet on Bahar is paid out 1:1; bets placed on Andar are collected by the dealer, and the round ends."
+            ]
+        }
+    },
+    {
+        "id": "texas-holdem",
+        "category": "Casino & Betting",
+        "title": "Texas Hold'em",
+        "origin": "Global",
+        "players": "2-10",
+        "deck": "Standard 52-card",
+        "summary": "The global standard for poker, focusing on betting, bluffing, and community cards.",
+        "rules": {
+            "objective": "Form the best possible 5-card poker hand using any combination of your 2 private hole cards and the 5 shared community cards to win the chips in the pot.",
+            "setup": [
+                "The player immediately left of the dealer places a forced small bet (Small Blind).",
+                "The next player to the left places a forced larger bet (Big Blind).",
+                "The dealer deals exactly 2 private cards (hole cards) face down to every player."
+            ],
+            "gameplay": [
+                "Pre-Flop: Players look at their hole cards. Betting begins with the player to the left of the Big Blind. Players can Fold (quit), Call (match), or Raise (increase).",
+                "The Flop: The dealer reveals 3 community cards face up in the center. A second betting round occurs.",
+                "The Turn: The dealer reveals a 4th community card. A third betting round occurs.",
+                "The River: The dealer reveals the 5th community card. The final betting round occurs."
+            ],
+            "winning": "If more than one player remains, a 'Showdown' occurs. Players reveal their hole cards, and the highest-ranking standard 5-card poker hand wins the pot.",
+            "walkthrough": [
+                "Six players sit at the table. The Small Blind and Big Blind post their forced bets, then everyone is dealt 2 private hole cards.",
+                "Pre-Flop: with pocket Kings, Maria raises. Two players fold, four call.",
+                "The Flop reveals 3 community cards \u2014 Queen, 9, 2 \u2014 giving Maria an overpair. Betting round: she bets again, one more player folds.",
+                "The Turn adds a 4th community card, an 8. Maria continues betting to protect her strong hand.",
+                "The River reveals the 5th and final community card, a Jack. A last betting round happens before the Showdown.",
+                "At Showdown, remaining players reveal their hole cards. Maria's pair of Kings (using her hole cards plus the community cards) beats an opponent's two pair, winning her the entire pot."
+            ]
+        }
+    },
+    {
+        "id": "indian-rummy",
+        "category": "Drafting & Collection",
+        "title": "Indian Rummy",
+        "origin": "India",
+        "players": "2-6",
+        "deck": "Two 52-card decks + Jokers",
+        "summary": "A 13-card draw-and-discard game focused on making valid sequences and sets.",
+        "rules": {
+            "objective": "Be the first player to meld all 13 cards in your hand into valid sequences and sets, ensuring at least one sequence is pure (no jokers).",
+            "setup": [
+                "Deal 13 cards to each player.",
+                "Place the remaining deck face down in the center as the stockpile.",
+                "Flip the top card of the stockpile face up to start the discard pile."
+            ],
+            "gameplay": [
+                "On your turn, you must draw one card from either the face-down stockpile or the face-up discard pile.",
+                "You must then discard one card from your hand face up onto the discard pile.",
+                "Throughout the game, organize your hand into Sets (3 or 4 cards of the same rank, different suits) and Sequences (3 or more consecutive cards of the same suit).",
+                "Printed Jokers and randomly selected wild cards can be used to substitute any card in a set or impure sequence."
+            ],
+            "winning": "When all 13 of your cards form valid sets and sequences (including at least one pure sequence), discard your 14th card face down to 'Declare'. If your hand is valid, you win the round.",
+            "walkthrough": [
+                "Each of four players is dealt 13 cards; the stockpile and an open discard pile sit in the center.",
+                "On his turn, Arjun draws the top card from the stockpile. He now organizes his hand mentally: he already has 4-5-6 of Spades (a pure sequence) and a set of three 9s.",
+                "He discards a stray card that doesn't fit any combination.",
+                "Several turns later, Arjun draws a Joker from the discard pile and uses it to complete an impure sequence (7-8-Joker of Hearts, standing in for a 9).",
+                "Once all 13 of Arjun's cards form valid sets and sequences \u2014 including at least one pure sequence with no Jokers \u2014 he discards his 14th and final card face down to Declare.",
+                "Other players' hands are checked; since Arjun's meld is fully valid, he wins the round."
+            ]
+        }
+    },
+    {
+        "id": "monopoly-deal",
+        "category": "Drafting & Collection",
+        "title": "Monopoly Deal",
+        "origin": "Global",
+        "players": "2-5",
+        "deck": "Custom 110-card deck",
+        "summary": "A fast-paced, 15-minute cutthroat card game.",
+        "rules": {
+            "objective": "Be the first player to collect 3 complete property sets of different colors.",
+            "setup": [
+                "Shuffle the deck and deal 5 cards to each player.",
+                "Place the remaining cards face down in the center as a draw pile."
+            ],
+            "gameplay": [
+                "At the start of your turn, draw 2 cards from the draw pile. (If you start with 0 cards, draw 5).",
+                "Play up to 3 cards from your hand into your play area. You can place money/action cards into your 'Bank', lay down Property cards, or play Action cards (charge rent, steal, demand money) into the center discard pile.",
+                "If another player charges you rent or plays an action card against you, you must pay using cards in your Bank or properties you have on the table. You cannot pay from your hand."
+            ],
+            "winning": "The game ends instantly the moment a player lays down their third complete property set of a different color.",
+            "walkthrough": [
+                "Each of three players is dealt 5 cards. On her turn, Sofia draws 2 new cards, bringing her hand to 7.",
+                "She plays a Green property card into her play area, plays a $2M money card into her Bank, and plays a 'Pass Go' action card to draw 2 more cards \u2014 using all 3 of her allowed plays.",
+                "On a later turn, an opponent plays a 'Debt Collector' card demanding $5M from Sofia; she pays using cards from her Bank since she can't pay from her hand.",
+                "Sofia collects a third property of the same color \u2014 completing her third full monopoly set (having already finished a Light Blue and a Brown set).",
+                "The moment that third full set lands on the table, the game ends immediately in her favor."
+            ]
+        }
+    },
+    {
+        "id": "sushi-go",
+        "category": "Drafting & Collection",
+        "title": "Sushi Go!",
+        "origin": "Global / Asian Theme",
+        "players": "2-8",
+        "deck": "Custom 108-card deck",
+        "summary": "A 'pick and pass' drafting game.",
+        "rules": {
+            "objective": "Draft the most valuable combinations of sushi dishes over 3 rounds to score the most points.",
+            "setup": [
+                "Deal a specific number of cards to each player depending on the player count (e.g., 10 cards for 2 players, 7 cards for 5 players).",
+                "Keep your hand hidden."
+            ],
+            "gameplay": [
+                "All players simultaneously choose exactly one card from their hand they wish to keep and place it face down in front of them.",
+                "Once everyone has chosen, all players reveal their chosen card simultaneously.",
+                "Players then pass their remaining hand of cards to the player on their left.",
+                "Players pick up the new hand passed to them, choose one card, reveal, and pass again until all cards have been played."
+            ],
+            "winning": "At the end of a round, score points based on combinations (e.g., Dumplings score more the more you have, Sashimi requires a set of 3). After 3 rounds, the player with the highest total score wins.",
+            "walkthrough": [
+                "In a 4-player game, everyone is dealt 8 cards. All players secretly choose 1 card from their hand and place it face down.",
+                "Everyone reveals simultaneously: Player A picks a Tempura, Player B a Dumpling, Player C a Wasabi, Player D a Sashimi.",
+                "Each player passes their remaining 7 cards to the player on their left and receives a new hand of 7 from their right.",
+                "This repeats \u2014 pick, reveal, pass \u2014 until all cards from that round are used up.",
+                "At round's end, players score: Player B, who collected 4 Dumplings this round, scores a large bonus since Dumplings score more the more you've collected.",
+                "After 3 full rounds of picking and passing, all scores are totaled and the highest overall score wins."
+            ]
+        }
+    },
+    {
+        "id": "literature",
+        "category": "Casual & Family",
+        "title": "Literature",
+        "origin": "India / College Classic",
+        "players": "6 or 8 (in two teams)",
+        "deck": "Standard 52-card",
+        "summary": "A highly strategic, team-based, advanced version of Go Fish.",
+        "rules": {
+            "objective": "Work with your team to collect and declare 'half-suits' using memory and deduction to score points.",
+            "setup": [
+                "Form two teams of equal numbers.",
+                "Divide the 52-card deck into 8 'half-suits' of 6 cards each (e.g., Minor Hearts 2-7, Major Hearts 9-A). All 8s are removed from the deck.",
+                "Deal all 48 cards evenly among players."
+            ],
+            "gameplay": [
+                "On your turn, ask a specific opponent for a specific card (e.g., 'Do you have the 4 of Spades?').",
+                "Crucial Rule: You must hold at least one card of the corresponding half-suit in your hand to ask for a card from it, but you cannot ask for a card you already hold.",
+                "If the opponent has the card, they must give it to you, and you get another turn.",
+                "If they do not have it, your turn ends, and it becomes their turn.",
+                "A wrong 'ask' (asking for a card you already hold, or asking without holding any card in that half-suit) immediately ends your turn even if it wasn't intended as a mistake."
+            ],
+            "winning": "When you deduce that your team collectively holds all 6 cards of a half-suit, you can 'declare' it by stating exactly which teammate holds which card. Correct declarations score 1 point. The team with the most points wins.",
+            "walkthrough": [
+                "Six players form two teams of three. The deck is split into 8 half-suits of 6 cards (all 8s removed), dealt out evenly.",
+                "On his turn, Dev asks his opponent Nisha, 'Do you have the 4 of Spades?' \u2014 legal because Dev already holds another card from the Minor Spades half-suit.",
+                "Nisha does have it and must hand it over. Dev gets to go again.",
+                "Dev asks a different opponent for another card, but this time they don't have it \u2014 Dev's turn ends and play passes to that opponent.",
+                "Later, through memory and deduction of who has asked for what, Dev's team believes they hold the entire Major Hearts half-suit (9 through Ace) across their three players.",
+                "Dev declares it, correctly naming which teammate holds each of the 6 cards. His team scores 1 point for the correct declaration."
+            ]
+        }
+    },
+    {
+        "id": "bhabhi-donkey-get-away",
+        "category": "Casual & Family",
+        "title": "Bhabhi (Donkey / Get Away)",
+        "origin": "South Asia",
+        "players": "3-8",
+        "deck": "Standard 52-card",
+        "summary": "A shedding game where there is no winner, only a loser.",
+        "rules": {
+            "objective": "Get rid of all the cards in your hand as quickly as possible to avoid being the last player remaining.",
+            "setup": [
+                "Deal the entire deck out evenly to all players. Some players may have one more card than others, which is fine."
+            ],
+            "gameplay": [
+                "The player holding the Ace of Spades leads the first trick by playing it.",
+                "In clockwise order, players must follow suit by playing a card of the led suit.",
+                "The highest card of the led suit wins the trick, and that player leads the next trick.",
+                "If a player cannot follow suit, they must 'thok' (hit) by playing a card of a different suit. The trick immediately stops, and the player who played the highest card of the led suit must pick up the entire pile and add it to their hand."
+            ],
+            "winning": "As players empty their hands, they 'get away' and are safe. The last person left holding cards loses the game and is declared the Donkey (Bhabhi).",
+            "walkthrough": [
+                "Five players are dealt the full deck as evenly as possible. Whoever holds the Ace of Spades leads it to open the first trick.",
+                "Play moves clockwise; each player follows the led suit if they can.",
+                "The highest card of the led suit wins that trick, and its winner leads the next one \u2014 say a 10 of Hearts starts the next trick.",
+                "A player with no Hearts left is forced to 'thok,' discarding an off-suit card instead. This instantly ends the trick, and whoever played the highest Heart must scoop up the whole pile into their hand \u2014 a painful penalty.",
+                "As the game continues, players who successfully empty their hands 'get away' safely and stop playing.",
+                "Eventually only one player is left holding cards \u2014 they are declared the Donkey (Bhabhi) and lose the round."
+            ]
+        }
+    },
+    {
+        "id": "go-fish",
+        "category": "Casual & Family",
+        "title": "Go Fish",
+        "origin": "Global",
+        "players": "2-6",
+        "deck": "Standard 52-card",
+        "summary": "Ask opponents for specific ranks to build sets of four.",
+        "rules": {
+            "objective": "Collect the most 4-of-a-kind sets by asking opponents for specific cards.",
+            "setup": [
+                "Deal 7 cards to each player (for 2-3 players) or 5 cards (for 4+ players).",
+                "Spread the remaining cards face down in the center of the table as the 'ocean' or 'pool'."
+            ],
+            "gameplay": [
+                "On your turn, ask one specific opponent for a specific card rank (e.g., 'Do you have any 7s?'). You must already hold at least one card of that rank.",
+                "If they have any cards of that rank, they must give all of them to you, and you get to take another turn.",
+                "If they do not have the requested rank, they say 'Go Fish!'",
+                "You must then draw one card from the center pool. If you draw the card you just asked for, show it, and take another turn. Otherwise, your turn ends."
+            ],
+            "winning": "Whenever you collect a complete set of four matching ranks, place them face up in front of you. The player with the most sets when all cards are gone wins.",
+            "walkthrough": [
+                "Three players are dealt 7 cards each, with the rest spread face down as the 'ocean'.",
+                "Holding two 7s, Mia asks Tom, 'Do you have any 7s?' Tom has one and must hand it over \u2014 Mia now has three 7s and gets to go again.",
+                "Mia asks Tom for Kings this time; he has none and says 'Go Fish!' Mia draws from the ocean, and by luck, draws the 7 she needed for a full 4-of-a-kind \u2014 so she shows it and takes another turn.",
+                "Play passes to the next player when a Go Fish draw doesn't match what was asked for.",
+                "Whenever any player collects all 4 of a rank, they lay that set face up in front of them.",
+                "Once the ocean and all hands are empty, the player with the most completed 4-of-a-kind sets wins."
+            ]
+        }
+    },
+    {
+        "id": "bluff-cheat-420",
+        "category": "Casual & Family",
+        "title": "Bluff (Cheat / 420)",
+        "origin": "Global",
+        "players": "3-10",
+        "deck": "Standard 52-card",
+        "summary": "A game of deception and hand-shedding.",
+        "rules": {
+            "objective": "Be the first player to successfully get rid of all the cards in your hand through playing valid cards or successfully lying.",
+            "setup": [
+                "Deal the entire deck evenly among all players."
+            ],
+            "gameplay": [
+                "The first player selects 1 to 4 cards of the same rank from their hand, places them face down in the center, and announces the rank (e.g., 'Two Kings').",
+                "The next player must place cards face down and claim they are the *same rank* as the previous play (or follow a strict ascending/descending rule depending on regional variations), or they can pass.",
+                "At any point after a player puts cards down, any other player can call 'Bluff!' or 'Cheat!' if they think the person is lying.",
+                "The contested cards are flipped over. If the player lied, they must pick up the entire center pile. If they told the truth, the accuser picks up the pile."
+            ],
+            "winning": "The first player to get rid of their last card and survive a potential bluff challenge wins the game.",
+            "walkthrough": [
+                "Four players split the deck evenly. The first player, Karan, plays 2 cards face down claiming 'Two Kings' \u2014 though one is actually a 7.",
+                "The next player, Leah, must play cards also claiming Kings (or follow the table's ascending rule), placing 1 card down and saying 'One King' \u2014 she's telling the truth.",
+                "Suspicious of Karan's earlier play, another player calls 'Bluff!' on his turn.",
+                "Karan's cards are flipped over, revealing the 7 \u2014 he was lying, so he must pick up the entire center pile, growing his hand substantially.",
+                "Play continues around the table; players keep shedding cards through a mix of honest plays and gutsy lies.",
+                "The first player to play their last card and survive without being successfully challenged wins the game."
+            ]
+        },
+        "personal_note": "I CANT LIE GOOD SO I HATE THIS GAME BUT I DO LOVE THIS GAME LOSING IS FUN 10/10"
+    },
+    {
+        "id": "exploding-kittens",
+        "category": "Modern Party Games",
+        "title": "Exploding Kittens",
+        "origin": "Global",
+        "players": "2-5",
+        "deck": "Custom deck",
+        "summary": "A highly strategic, kitty-powered version of Russian Roulette.",
+        "rules": {
+            "objective": "Avoid drawing an Exploding Kitten card to be the last player left alive.",
+            "setup": [
+                "Remove all Exploding Kittens and Defuse cards from the deck.",
+                "Deal exactly 4 random cards and 1 Defuse card to each player (everyone starts with a 5-card hand).",
+                "Insert enough Exploding Kittens back into the deck so there is exactly 1 fewer kitten than the number of players. Shuffle the deck and place it face down."
+            ],
+            "gameplay": [
+                "On your turn, you may play as many action cards from your hand as you want into the center discard pile (e.g., skip your turn, attack another player, peek at the top cards).",
+                "You must end your turn by drawing one card from the top of the draw pile.",
+                "If you draw an Exploding Kitten, you must play a Defuse card immediately. You then secretly re-insert the kitten back anywhere in the draw pile.",
+                "If you draw a kitten and do not have a Defuse card, you explode and are out of the game."
+            ],
+            "winning": "The game continues until all but one player has exploded. The last surviving player wins.",
+            "walkthrough": [
+                "Four players each start with a 5-card hand (4 random cards plus a Defuse) after Kittens are seeded back into the deck.",
+                "On her turn, Zoe plays a 'Skip' action card to end her turn without drawing \u2014 avoiding the risk entirely.",
+                "The next player, Raj, plays an 'Attack' card on his turn, forcing the following player to take two turns in a row instead of one.",
+                "That player draws twice; on the second draw, they pull an Exploding Kitten! They immediately play their Defuse card to survive, then secretly slide the Kitten back into the deck a few cards from the top.",
+                "Later, another player draws a Kitten but has already used their Defuse \u2014 they explode and are eliminated from the game.",
+                "Play continues until only one player remains, uneliminated, who is declared the winner."
+            ]
+        }
+    },
+    {
+        "id": "taco-cat-goat-cheese-pizza",
+        "category": "Modern Party Games",
+        "title": "Taco Cat Goat Cheese Pizza",
+        "origin": "Global",
+        "players": "3-8",
+        "deck": "Custom deck",
+        "summary": "A chaotic, high-energy party game.",
+        "rules": {
+            "objective": "Get rid of all your cards and be the first to successfully slap the central pile during a match.",
+            "setup": [
+                "Shuffle the deck and deal all cards evenly face down to the players. Players keep their cards in a personal draw pile and must not look at them."
+            ],
+            "gameplay": [
+                "The first player flips their top card face up into the center while simultaneously saying 'Taco'.",
+                "The next player flips their card into the center and says 'Cat'.",
+                "Play continues around the table following the spoken sequence: 'Taco', 'Cat', 'Goat', 'Cheese', 'Pizza', repeating endlessly.",
+                "If the card flipped ever matches the word spoken, all players must instantly slap their hands onto the center pile."
+            ],
+            "winning": "The last person to slap the pile must pick up all the cards and add them to their draw pile. The first person to empty their draw pile AND successfully be the first to slap a match wins.",
+            "walkthrough": [
+                "Four players each get an even, face-down personal draw pile they haven't looked at.",
+                "Player A flips their top card while saying 'Taco' \u2014 it happens to be a picture of a taco.",
+                "Because the spoken word matched the card flipped, all four players scramble to slap the center pile as fast as possible.",
+                "The slowest player to slap must pick up the entire center pile and add it to their own draw pile \u2014 a real setback.",
+                "Play resumes with the sequence restarting at 'Taco,' cycling through Cat, Goat, Cheese, Pizza, and back to Taco again.",
+                "The game continues until someone empties their draw pile entirely and is the fastest to slap a match, winning outright."
+            ]
+        }
+    },
+    {
+        "id": "uno",
+        "category": "Casual & Family",
+        "title": "Uno",
+        "origin": "Global",
+        "players": "2-10",
+        "deck": "Custom 108-card deck",
+        "summary": "A highly popular shedding game based on matching colors and numbers.",
+        "rules": {
+            "objective": "Be the first player to get rid of all the cards in your hand by matching them to the discard pile.",
+            "setup": [
+                "Deal 7 cards to each player.",
+                "Place the remaining deck face down as a draw pile, and flip the top card to start the discard pile."
+            ],
+            "gameplay": [
+                "On your turn, play a card from your hand that matches the top card of the discard pile by either color or number.",
+                "You can also play Action cards (Skip, Reverse, Draw Two) to hinder opponents, or play Wild cards to change the current color.",
+                "If you cannot play a valid card, you must draw one card from the draw pile. If the drawn card can be played, you may play it immediately.",
+                "Crucially, when you play your second-to-last card, you must yell 'UNO!' before the next player begins their turn."
+            ],
+            "winning": "If you forget to say 'UNO!' and another player catches you, you must draw 2 penalty cards. The first player to play their final card wins the round.",
+            "walkthrough": [
+                "Four players are dealt 7 cards each; the discard pile opens with a Blue 5.",
+                "Player A plays a Blue 8, matching color. Player B plays a Wild card, declaring the new color as Red.",
+                "Player C, lacking any Red cards, plays a Draw Two, forcing Player D to draw 2 cards and skip their turn.",
+                "Play skips to Player A, who plays their second-to-last card and calls out 'UNO!' just in time.",
+                "On her next turn, Player A plays her final card, a Red 4, ending the round instantly.",
+                "Points are tallied from the cards left in everyone else's hands, and Player A wins that round outright."
+            ]
+        }
+    },
+    {
+        "id": "satte-pe-satta-7-on-7",
+        "category": "Casual & Family",
+        "title": "Satte Pe Satta (7 on 7)",
+        "origin": "India",
+        "players": "3-8",
+        "deck": "Standard 52-card",
+        "summary": "A domino-style card shedding game where the 7 of Hearts starts.",
+        "rules": {
+            "objective": "Be the first player to play all the cards in your hand by building sequences sequentially from the 7s.",
+            "setup": [
+                "Deal the entire 52-card deck evenly among all players."
+            ],
+            "gameplay": [
+                "The player holding the 7 of Hearts must begin the game by playing it face up in the center of the table.",
+                "The next player must either play the 8 of Hearts, the 6 of Hearts, or another 7 (to open a new suit column).",
+                "Play continues clockwise. Players must add to the ends of the existing suits, building sequentially up to the King or down to the Ace.",
+                "If a player has a valid move, they must play it. If they have no valid cards to play, they must pass their turn."
+            ],
+            "winning": "The first player to successfully shed all of their cards wins the game.",
+            "walkthrough": [
+                "Five players are dealt the full deck as evenly as possible. Whoever holds the 7 of Hearts must open by playing it in the center.",
+                "The next player plays the 8 of Hearts, extending that suit's sequence upward.",
+                "Another player, holding the 7 of Spades, opens a brand-new column instead of extending Hearts.",
+                "Play continues clockwise; a player with the 6 of Hearts extends the Hearts sequence downward on the other end.",
+                "A player with no valid card to add to any open sequence (and no 7 to start a new one) must pass their turn.",
+                "The first player to shed every card from their hand across the growing columns wins the game."
+            ]
+        }
+    },
+    {
+        "id": "phase-10",
+        "category": "Casual & Family",
+        "title": "Phase 10",
+        "origin": "Global",
+        "players": "2-6",
+        "deck": "Custom 108-card deck",
+        "summary": "A rummy-type game with 10 specific phases to complete.",
+        "rules": {
+            "objective": "Be the first player to complete all 10 specific phases in sequential order across multiple rounds.",
+            "setup": [
+                "Deal 10 cards to each player.",
+                "Place the remaining deck face down and flip the top card to start the discard pile."
+            ],
+            "gameplay": [
+                "On your turn, draw one card from the deck or the discard pile.",
+                "If you have the necessary cards to complete your current Phase (e.g., Phase 1 is '2 sets of 3'), you may lay them face up on the table.",
+                "Once you have laid down your Phase, you can 'hit' on other players' completed phases to shed remaining cards.",
+                "You must always end your turn by discarding one card."
+            ],
+            "winning": "A round ends when one player empties their hand. Any player who completed their phase that round moves on to the next phase for the next round. The first person to complete Phase 10 wins the game.",
+            "walkthrough": [
+                "Four players are dealt 10 cards each. Everyone is working toward Phase 1: two sets of 3.",
+                "On his turn, Leo draws a card from the discard pile that completes his second set of three matching cards. He lays both sets face up, completing Phase 1 for this round.",
+                "Now free to shed, Leo 'hits' a match onto another player's already-completed phase, getting rid of an extra card from his hand.",
+                "He must still end his turn by discarding one card.",
+                "The round ends the moment any player empties their hand completely. Everyone who finished their phase this round (including Leo) advances to Phase 2 next round; anyone who didn't stays on their current phase.",
+                "The first player to complete Phase 10 in a future round wins the whole game."
+            ]
+        }
+    },
+    {
+        "id": "hazari",
+        "category": "Strategy & Trick-Taking",
+        "title": "Hazari",
+        "origin": "South Asia",
+        "players": "4",
+        "deck": "Standard 52-card",
+        "summary": "A classic point-trick game aiming to score 1000 points.",
+        "rules": {
+            "objective": "Score a cumulative total of 1000 points over multiple hands by capturing high-value cards in tricks.",
+            "setup": [
+                "Deal 13 cards to all 4 players.",
+                "There is no trump suit in standard Hazari."
+            ],
+            "gameplay": [
+                "The player to the dealer's right leads the first trick.",
+                "Players must follow suit if possible. The highest card of the led suit wins the trick.",
+                "The goal is not just to win tricks, but to win tricks containing valuable point cards.",
+                "Point values are: Aces=10, Kings=10, Queens=10, Jacks=10, 10s=10, 9s=10. All other cards (2-8) score 0."
+            ],
+            "winning": "At the end of a round, players tally the points in their captured tricks. The first player to reach 1000 points across several rounds wins.",
+            "walkthrough": [
+                "Four players are dealt 13 cards each with no trump suit in play.",
+                "The player to the dealer's right leads a Queen of Diamonds; everyone follows suit, and the King of Diamonds \u2014 the highest Diamond played \u2014 wins the trick.",
+                "That player leads next. On this trick, a valuable 10 and a 9 both land in the pile, along with two low cards.",
+                "The winner of that trick collects all four cards, banking those two 10-point cards toward their total.",
+                "Play continues through all 13 tricks; players who chase point cards (Aces, Kings, Queens, Jacks, 10s, 9s \u2014 each worth 10) rather than just winning tricks tend to score higher.",
+                "At the end of several hands, whoever's running total first reaches 1000 points wins the game."
+            ]
+        }
+    },
+    {
+        "id": "seep-sip",
+        "category": "Strategy & Trick-Taking",
+        "title": "Seep (Sip)",
+        "origin": "North India",
+        "players": "4 (in partnerships)",
+        "deck": "Standard 52-card",
+        "summary": "A traditional fishing and point-capturing game where players build 'houses' of cards.",
+        "rules": {
+            "objective": "Capture valuable point cards from the floor, particularly Spades, to outscore the opposing team.",
+            "setup": [
+                "Deal 4 cards to the first player. They examine them and bid on a point value they intend to build on the floor.",
+                "The dealer then places 4 cards face up on the floor, and deals the rest of the cards so everyone has 12."
+            ],
+            "gameplay": [
+                "Players take turns playing one card from their hand.",
+                "You can use your card to 'capture' floor cards of the exact same rank, or a combination of floor cards that add up to its value.",
+                "Alternatively, you can 'build houses' by stacking cards together to protect them and set up larger captures for future turns.",
+                "If a player captures all cards currently on the floor in a single move, they score a 'Seep' (a bonus of 50 points)."
+            ],
+            "winning": "Points are tallied from captured cards. All Spades hold point values corresponding to their rank, and Aces are worth 1 point. The team with the most points after the round ends wins.",
+            "walkthrough": [
+                "Four players in two partnerships start with the first player receiving 4 cards and bidding a point value they think they can build on the floor.",
+                "The dealer lays 4 cards face up on the floor \u2014 say a 3, 6, 9, and King \u2014 then deals the rest so everyone has 12 cards.",
+                "On his turn, a player holding a 9 captures the floor's 9 directly by matching rank.",
+                "Another player, holding a 3 and wanting to protect two floor cards from being captured, instead 'builds a house' by stacking their 3 onto the floor's 6, creating a combined pile worth 9 to capture later.",
+                "Later, a player plays a card that captures every single card remaining on the floor in one move \u2014 scoring a bonus 'Seep' worth 50 points.",
+                "At the end of the round, teams add up the point value of captured Spades (by rank) and Aces (1 point each); the higher-scoring team wins."
+            ]
+        }
+    },
+    {
+        "id": "euchre",
+        "category": "Strategy & Trick-Taking",
+        "title": "Euchre",
+        "origin": "Global",
+        "players": "4 (in partnerships)",
+        "deck": "24-card (9 to Ace)",
+        "summary": "A fast-paced trick-taking game with a shifting trump suit.",
+        "rules": {
+            "objective": "Work with your partner to win at least 3 out of the 5 tricks in a round to score points.",
+            "setup": [
+                "Form two teams of two. Use a 24-card deck containing only 9, 10, J, Q, K, A of each suit.",
+                "Deal 5 cards to each player. Place the remaining 4 cards in the center and flip the top card face up."
+            ],
+            "gameplay": [
+                "Players evaluate their hands and bid (accept or pass) on whether to make the flipped card's suit the trump suit.",
+                "If accepted, the dealer takes the flipped card. If everyone passes, a second bidding round allows players to call any other suit as trump.",
+                "The highest card is the Jack of the trump suit (Right Bower), followed by the Jack of the same color suit (Left Bower), then A, K, Q, 10, 9 of trump.",
+                "Players play 5 tricks, following suit if possible."
+            ],
+            "winning": "The team that called trump must win at least 3 tricks to score 1 point (or 2 points if they win all 5). If they fail, they are 'Euchred' and the opposing team scores 2 points. First team to 10 points wins.",
+            "walkthrough": [
+                "Two teams of two are dealt 5 cards each from the 24-card deck; the next card is flipped face up as a proposed trump.",
+                "The flipped card is a Heart. The first player to bid 'Order it up' accepts Hearts as trump; the dealer picks up that card and discards one from his hand.",
+                "The Jack of Hearts (Right Bower) is now the single highest card in the game, followed by the Jack of Diamonds (same color, the Left Bower), then Ace, King, Queen, 10, 9 of Hearts.",
+                "Five tricks are played, following suit where possible; the ordering team manages to win 4 of the 5 tricks.",
+                "Because they won at least 3, the calling team scores 1 point (they'd have scored 2 for a clean sweep of all 5).",
+                "Hands continue, trump rotating each deal, until one team's cumulative score reaches 10."
+            ]
+        }
+    },
+    {
+        "id": "coup",
+        "category": "Modern Party Games",
+        "title": "Coup",
+        "origin": "Global",
+        "players": "2-6",
+        "deck": "Custom 15-card deck",
+        "summary": "A game of deduction, bribery, and bluffing in a dystopian sci-fi universe.",
+        "rules": {
+            "objective": "Eliminate the influence of all other players and be the last survivor.",
+            "setup": [
+                "Each player starts with 2 coins and 2 hidden character cards (their 'influence').",
+                "The 5 possible characters are Duke, Assassin, Captain, Ambassador, and Contessa."
+            ],
+            "gameplay": [
+                "On your turn, take one action: collect income (1 coin), take foreign aid (2 coins), or use a character ability (e.g., the Duke takes 3 coins, the Assassin pays 3 coins to kill someone).",
+                "You can bluff and use the ability of any character, regardless of whether you actually hold their card.",
+                "If another player doubts you, they call your bluff. If you were lying, you must permanently reveal and lose one of your cards. If you were telling the truth, you reveal the card, shuffle it back in to draw a new one, and the challenger loses a card."
+            ],
+            "winning": "Once a player gathers 7 coins, they can launch an unblockable 'Coup', forcing any player to lose a card. The last player with at least one hidden card remaining wins.",
+            "walkthrough": [
+                "Four players each start with 2 coins and 2 hidden influence cards from a pool of Duke, Assassin, Captain, Ambassador, and Contessa.",
+                "On her turn, Anya claims to be the Duke and takes 3 coins as Tax \u2014 though she's actually holding a Captain and a Contessa.",
+                "Another player doubts her and calls the bluff. Anya can't reveal a Duke, so she must permanently give up one of her hidden cards, losing an influence.",
+                "Later, a player with a genuine Assassin pays 3 coins to assassinate Anya's remaining influence. She has no counter-card to block it and loses her last influence, eliminating her from the game.",
+                "The remaining players keep bluffing, challenging, and eliminating each other's influence.",
+                "Once a player accumulates 7 coins, they can Coup an opponent outright, forcing a lost influence with no possible block \u2014 play continues until only one player still has influence remaining."
+            ]
+        }
+    },
+    {
+        "id": "unstable-unicorns",
+        "category": "Modern Party Games",
+        "title": "Unstable Unicorns",
+        "origin": "Global",
+        "players": "2-8",
+        "deck": "Custom deck",
+        "summary": "Build a unicorn army and betray your friends.",
+        "rules": {
+            "objective": "Be the first person to successfully collect 7 Unicorns in your personal Stable.",
+            "setup": [
+                "Each player starts with exactly one Baby Unicorn in their Stable.",
+                "Deal 5 cards from the main deck to each player."
+            ],
+            "gameplay": [
+                "On your turn, you must draw a card. Then, you may play one card from your hand.",
+                "You can play Unicorn cards to build your army, Magic cards for one-time effects, or Upgrade/Downgrade cards to buff your stable or nerf an opponent's.",
+                "Any player can play an instant 'Neigh' card at any time to cancel the card you just tried to play, stopping its effect entirely."
+            ],
+            "winning": "The game ends the exact moment a player has 7 Unicorns in their Stable. They are declared the Righteous Ruler of All Things Magical.",
+            "walkthrough": [
+                "Four players each start with one Baby Unicorn in their Stable and a 5-card hand.",
+                "On her turn, Jade draws a card, then plays a Unicorn card, adding a second unicorn to her Stable.",
+                "On a later turn, an opponent plays a Downgrade card aimed at destroying one of Jade's unicorns \u2014 but Jade instantly plays her 'Neigh' card to cancel that effect entirely.",
+                "Turns continue with players drawing and playing one card each, some building their armies and others sabotaging rivals with Magic or Upgrade/Downgrade cards.",
+                "Jade steadily grows her Stable to 6 unicorns while fending off attacks.",
+                "On a later turn, Jade plays her 7th unicorn card, instantly ending the game and making her the Righteous Ruler of All Things Magical."
+            ]
+        }
+    },
+    {
+        "id": "cards-against-humanity",
+        "category": "Modern Party Games",
+        "title": "Cards Against Humanity",
+        "origin": "Global",
+        "players": "4-20+",
+        "deck": "Custom deck",
+        "summary": "A famously inappropriate fill-in-the-blank party game.",
+        "rules": {
+            "objective": "Submit the funniest white answer cards to win black prompt cards and accumulate Awesome Points.",
+            "setup": [
+                "Deal 10 white 'answer' cards to each player.",
+                "Designate one player to be the first 'Card Czar'."
+            ],
+            "gameplay": [
+                "The Card Czar draws a black 'prompt' card and reads it aloud (it contains a question or a fill-in-the-blank phrase).",
+                "Every other player chooses the funniest white card from their hand to answer the prompt and passes it face down to the Czar.",
+                "The Czar shuffles the submitted answers and reads each one aloud within the context of the prompt.",
+                "The Czar subjectively chooses their favorite answer."
+            ],
+            "winning": "The player who submitted the chosen answer wins the black card, which represents one Awesome Point. Players redraw up to 10 white cards, and the role of Czar passes to the left. The first to a predetermined number of points wins.",
+            "walkthrough": [
+                "Six players are each dealt 10 white answer cards. Ben is chosen as the first Card Czar.",
+                "Ben draws a black prompt card and reads it aloud to the table.",
+                "Every other player privately picks the funniest white card in their hand to answer it and passes it face down to Ben.",
+                "Ben shuffles the submissions so no one knows who wrote what, then reads each combination aloud with dramatic timing.",
+                "He picks his favorite; that player wins the black card as an Awesome Point.",
+                "Everyone draws back up to 10 white cards, the Czar role passes to the player on Ben's left, and play continues until someone reaches the agreed target score."
+            ]
+        }
+    },
+    {
+        "id": "blackjack-21",
+        "category": "Casino & Betting",
+        "title": "Blackjack (21)",
+        "origin": "Global",
+        "players": "1-7 vs Dealer",
+        "deck": "1-8 Standard decks",
+        "summary": "Beat the dealer by getting a hand total as close to 21 as possible without busting.",
+        "rules": {
+            "objective": "Achieve a hand value closer to 21 than the dealer without going over (busting).",
+            "setup": [
+                "Players place their initial bets in their designated betting boxes.",
+                "The dealer deals two cards face up to each player, and two cards to themselves (one face up, one face down)."
+            ],
+            "gameplay": [
+                "Card values: Numbers 2-10 are face value, Face cards (J, Q, K) are 10, and Aces can be 1 or 11.",
+                "Starting to the dealer's left, players decide how to act: 'Hit' (request another card) to increase their total, or 'Stand' (stop taking cards) to keep their current total.",
+                "If a player's total exceeds 21, they 'Bust' and instantly lose their bet.",
+                "Once all players have acted, the dealer reveals their face-down card. The dealer must hit until their total is 17 or higher."
+            ],
+            "winning": "If the dealer busts, all remaining players win. If the dealer stands, any player with a higher total than the dealer wins 1:1 payout. A 'Blackjack' (an Ace and a 10-value card on the initial deal) usually pays 3:2.",
+            "walkthrough": [
+                "Four players place their bets in front of them. The dealer deals two cards face up to each player and two to himself \u2014 one face up, one face down.",
+                "Looking at her 10 and 6 (a total of 16), Priya decides to 'Hit' and draws a 4, bringing her total to 20 \u2014 she chooses to 'Stand'.",
+                "The next player draws on a weak hand and busts past 21, instantly losing their bet.",
+                "Once everyone has acted, the dealer flips his hidden card, revealing a total of 15, and must hit again per the rules \u2014 drawing a card that brings him to 19.",
+                "Priya's 20 beats the dealer's 19, so she wins her bet at 1:1.",
+                "A player who was dealt an Ace and a 10-value card right from the start (a natural Blackjack) would have been paid out at the higher 3:2 rate instead."
+            ]
+        }
+    },
+    {
+        "id": "baccarat",
+        "category": "Casino & Betting",
+        "title": "Baccarat",
+        "origin": "Global",
+        "players": "1-14",
+        "deck": "6-8 Standard decks",
+        "summary": "Bet on whether the 'Player' or 'Banker' hand will win.",
+        "rules": {
+            "objective": "Correctly wager on which of two hands (the 'Player' or the 'Banker') will achieve a total value closest to 9.",
+            "setup": [
+                "Before any cards are dealt, players place their chips on the 'Player' betting zone, the 'Banker' zone, or the 'Tie' zone."
+            ],
+            "gameplay": [
+                "The dealer deals two cards to the Player side and two cards to the Banker side.",
+                "Card values: Cards 2-9 are face value, 10s and Face cards are 0, and Aces are 1.",
+                "If the sum of a hand exceeds 9, the first digit is dropped (e.g., a 7 and an 8 equals 15, which becomes a 5).",
+                "Based on strict, predetermined casino rules, a third card may automatically be drawn for the Player, the Banker, or both. Players make no decisions during gameplay."
+            ],
+            "winning": "The hand with the total closest to 9 wins. Winning bets on the Player pay 1:1. Winning bets on the Banker pay 1:1 (minus a 5% casino commission). Tie bets typically pay 8:1.",
+            "walkthrough": [
+                "Players place chips on Player, Banker, or Tie before any cards are dealt.",
+                "The dealer deals two cards to the Player hand (a 6 and a 7, totaling 13 \u2014 the first digit is dropped, leaving 3) and two to the Banker hand (a 9 and a King, totaling 9).",
+                "Based on fixed casino drawing rules \u2014 not player choice \u2014 the Player hand's low total triggers an automatic third card draw.",
+                "The Banker's total of 9 is already the best possible score, so no further cards are drawn for that hand.",
+                "Comparing final totals, the Banker's 9 beats the Player's improved total, so Banker wins the hand.",
+                "Bets placed on Banker are paid 1:1 minus a small commission; Player bets lose, and any Tie bets would have paid out at roughly 8:1 had the totals matched."
+            ]
+        }
+    },
+    {
+        "id": "gin-rummy",
+        "category": "Drafting & Collection",
+        "title": "Gin Rummy",
+        "origin": "Global",
+        "players": "2",
+        "deck": "Standard 52-card",
+        "summary": "A classic two-player variant of Rummy.",
+        "rules": {
+            "objective": "Form your hand into sets and runs to reduce your unmatched 'deadwood' cards to 10 points or less.",
+            "setup": [
+                "Deal 10 cards to both players.",
+                "Place the remaining deck face down as the stockpile, and flip the top card to start the discard pile."
+            ],
+            "gameplay": [
+                "On your turn, you must draw the top card from either the face-down stockpile or the face-up discard pile.",
+                "You must then discard one card from your hand.",
+                "Throughout the round, organize your hand into melds (Sets of 3-4 cards of the same rank, or Runs of 3+ consecutive cards in the same suit)."
+            ],
+            "winning": "You can end the round by 'Knocking' if the total point value of your unmatched cards (deadwood) is 10 or less. Your opponent can then 'lay off' their unmatched cards onto your melds. The player with the lowest deadwood score wins the difference in points.",
+            "walkthrough": [
+                "Two players are each dealt 10 cards, with the discard pile started by one flipped card.",
+                "On his turn, Marco draws the top discard because it completes a run of 5-6-7 of Clubs in his hand.",
+                "He discards a card that doesn't fit anywhere, keeping his deadwood low.",
+                "Several turns later, Marco's hand consists of two full melds and just one unmatched 3 of Hearts (3 points of deadwood) \u2014 low enough to knock.",
+                "He knocks, laying down his melds; his opponent lays off any of their own unmatched cards that fit onto Marco's melds to reduce their own deadwood.",
+                "Comparing final deadwood totals, Marco's 3 points beats his opponent's 15, and he scores the 12-point difference for the round."
+            ]
+        }
+    },
+    {
+        "id": "crazy-eights",
+        "category": "Casual & Family",
+        "title": "Crazy Eights",
+        "origin": "Global",
+        "players": "2-7",
+        "deck": "Standard 52-card",
+        "summary": "The classic predecessor to Uno. Match the suit or rank of the top card.",
+        "rules": {
+            "objective": "Be the first player to get rid of all the cards in your hand.",
+            "setup": [
+                "Deal 5 cards to each player.",
+                "Place the remaining deck face down and flip the top card to start the discard pile."
+            ],
+            "gameplay": [
+                "On your turn, play a single card that matches the suit or the rank of the top card on the discard pile.",
+                "Eights are Wild. You can play an 8 at any time on top of any card. When you play an 8, you must announce a new suit that the next player must follow.",
+                "If you cannot play a matching card or an 8, you must draw cards from the deck one by one until you draw a playable card."
+            ],
+            "winning": "The first player to successfully shed all their cards wins the game.",
+            "walkthrough": [
+                "Three players are dealt 5 cards each, with the discard pile started by a flipped 6 of Spades.",
+                "The first player plays a 6 of Hearts, matching by rank.",
+                "The next player has no Hearts and no 6, but plays an 8 \u2014 announcing the new active suit is now Diamonds.",
+                "The following player, holding no Diamonds, must draw from the deck repeatedly until they pull a Diamond or another 8 they can legally play.",
+                "Play continues around the table, with players shedding cards whenever they have a legal match.",
+                "The first player to play their very last card wins the round outright."
+            ]
+        }
+    },
+    {
+        "id": "slapjack",
+        "category": "Casual & Family",
+        "title": "Slapjack",
+        "origin": "Global",
+        "players": "2-10",
+        "deck": "Standard 52-card",
+        "summary": "A chaotic reaction game where players try to win the entire deck.",
+        "rules": {
+            "objective": "Win all 52 cards in the deck by being the fastest to slap Jacks when they appear.",
+            "setup": [
+                "Deal the entire deck evenly face down among all players. Players keep their cards in a tight stack and must not look at them."
+            ],
+            "gameplay": [
+                "Taking turns in rapid succession, each player flips the top card of their deck outward (away from themselves so they don't see it first) into a central pile.",
+                "If any card played is a Jack, all players race to physically slap their hand down flat on top of the central pile.",
+                "The first player's hand to hit the Jack wins the entire central pile. They shuffle those cards and add them to the bottom of their personal deck.",
+                "If a player incorrectly slaps a card that isn't a Jack, they must give the top card of their personal deck to the player who played the card."
+            ],
+            "winning": "When a player runs out of cards, they have one last chance to stay in the game by slapping the next Jack. The game ends when one player has collected all 52 cards.",
+            "walkthrough": [
+                "Three players split the deck evenly, keeping their stacks face down and unseen.",
+                "Each player, in turn, flips their top card outward into a shared center pile: a 5, then a Queen, then a Jack.",
+                "The instant the Jack appears, all three players race to slap the pile flat with their hand.",
+                "The fastest player wins the entire center pile, shuffles it in, and adds it to the bottom of their personal stack.",
+                "Later, an eager player slaps at a King by mistake \u2014 since it's not a Jack, they must hand their own top card over to whoever played that King.",
+                "Play continues, with even players who've run out of cards getting one last chance to slap back into the game, until one player has collected all 52 cards."
+            ]
+        }
+    },
+    {
+        "id": "spoons",
+        "category": "Casual & Family",
+        "title": "Spoons",
+        "origin": "Global",
+        "players": "3-13",
+        "deck": "Standard 52-card + Spoons",
+        "summary": "A hilarious, fast-paced game of passing cards and grabbing spoons.",
+        "rules": {
+            "objective": "Collect 4 of a kind to grab a spoon, or react quickly enough to grab a spoon when someone else does, to avoid elimination.",
+            "setup": [
+                "Place spoons in the center of the table. There must be exactly one fewer spoon than the number of players.",
+                "Deal 4 cards to each player."
+            ],
+            "gameplay": [
+                "The dealer draws a card from the deck, decides whether to keep it or swap it with a card in their hand, and rapidly passes a card face down to the player on their left.",
+                "This continues continuously and rapidly in a circle. Players simultaneously pick up passed cards, swap if desired, and pass to their left.",
+                "As soon as a player collects 4 cards of the same rank (e.g., four 9s), they grab a spoon from the center.",
+                "Once the first spoon is grabbed, all other players must instantly race to grab one of the remaining spoons, regardless of their hand."
+            ],
+            "winning": "The player left without a spoon at the end of the round loses and is assigned a letter (S-P-O-O-N). If a player spells the full word over multiple rounds, they are eliminated.",
+            "walkthrough": [
+                "Five players sit around 4 spoons placed in the center \u2014 one fewer than the number of players. Each player is dealt 4 cards.",
+                "The dealer draws a card, decides to keep it or swap it into her hand, then quickly passes an unwanted card face down to her left.",
+                "This rapid passing continues around the table simultaneously \u2014 everyone picking up, deciding, and passing on at once.",
+                "Suddenly, a player collects all four Queens in his hand \u2014 he calmly reaches out and grabs a spoon from the center.",
+                "The moment the other players notice a spoon is missing, everyone scrambles to grab one of the 3 remaining spoons, regardless of what's in their hand.",
+                "The one player left without a spoon earns the letter 'S'. Over multiple rounds, whoever first spells the full word S-P-O-O-N is eliminated."
+            ]
+        }
+    },
+    {
+        "id": "president-scum-capitalism",
+        "category": "Casual & Family",
+        "title": "President (Scum/Capitalism)",
+        "origin": "Global",
+        "players": "4-7",
+        "deck": "Standard 52-card",
+        "summary": "A shedding game where your position in the next round is determined by when you finish.",
+        "rules": {
+            "objective": "Get rid of all your cards first to become the President in the next round, avoiding finishing last and becoming the Scum.",
+            "setup": [
+                "Deal all cards evenly among the players.",
+                "Card ranking from lowest to highest: 3, 4, 5... J, Q, K, A, and 2 is the absolute highest clearing card."
+            ],
+            "gameplay": [
+                "The first player leads a combination: a single card, a pair, a triple, or a four-of-a-kind.",
+                "The next player must play the *exact same number of cards*, but they must be of a *higher rank* (e.g., if a pair of 5s is led, the next player must play a pair of 6s or higher).",
+                "If a player cannot or chooses not to beat the previous play, they pass. Once everyone passes, the last person to play leads the next trick.",
+                "Playing a 2 immediately clears the board, and the person who played it leads the next trick."
+            ],
+            "winning": "The first player to empty their hand becomes the President. The second is the Vice President. The second-to-last is the Vice Scum, and the last is the Scum. In the next round, the Scum must give their two highest cards to the President, while the President gives the Scum two junk cards.",
+            "walkthrough": [
+                "Five players are dealt the deck as evenly as possible, with 3 as the lowest card and 2 as the highest.",
+                "The first player leads a pair of 6s. The next player must beat it with a higher pair \u2014 they play a pair of 9s.",
+                "A third player has no pair that beats 9s and passes. A fourth player plays a pair of Jacks.",
+                "Everyone else passes in turn; since no one beats the Jacks, that player collects nothing (the cards are simply cleared) and leads the next combination.",
+                "Later, a player plays a single 2 \u2014 the highest-ranking card in the game \u2014 instantly clearing the board and earning the right to lead again immediately.",
+                "The first player to empty their hand becomes President for the next round; the last player left holding cards becomes the Scum, who must hand over their two best cards to the President next round in exchange for two of the President's worst."
+            ]
+        }
+    },
+    {
+        "id": "secret-hitler",
+        "category": "Modern Party Games",
+        "title": "Secret Hitler",
+        "origin": "Global",
+        "players": "5-10",
+        "deck": "Custom deck",
+        "summary": "A dramatic game of political intrigue, hidden roles, and betrayal.",
+        "rules": {
+            "objective": "Work with your secret faction (Liberals or Fascists) to enact your team's policies or complete your faction's secondary objective.",
+            "setup": [
+                "Players are secretly dealt role cards dividing them into two uneven teams: a majority of Liberals, and a minority of Fascists (one of whom is secretly Hitler).",
+                "Fascists open their eyes and acknowledge each other during a blind setup phase. Hitler keeps their eyes closed but puts their thumb up so the Fascists know who they are."
+            ],
+            "gameplay": [
+                "In each round, the rotating Presidential Candidate nominates a Chancellor. The whole table votes on the government 'Ja!' (Yes) or 'Nein!' (No).",
+                "If elected, the President draws 3 policy tiles (which can be Liberal or Fascist), discards 1 face down, and passes the remaining 2 to the Chancellor.",
+                "The Chancellor discards 1 and enacts the final policy face up on the board.",
+                "If a Fascist policy is enacted, it may grant the President a one-time executive power (e.g., investigating a player's loyalty or assassinating them)."
+            ],
+            "winning": "Liberals win by enacting 5 Liberal policies or successfully assassinating Hitler. Fascists win by enacting 6 Fascist policies or if Hitler is elected Chancellor any time after 3 Fascist policies are already on the board.",
+            "walkthrough": [
+                "In a 7-player game, roles are secretly dealt: 4 Liberals, 2 Fascists, and 1 Hitler. The Fascists silently identify each other during setup; Hitler does not learn who the other Fascists are in games this size.",
+                "The rotating Presidential Candidate nominates a Chancellor. The whole table votes 'Ja!' or 'Nein!' and the government is approved by majority.",
+                "The elected President draws 3 policy tiles, discards 1 face down, and passes 2 to the Chancellor, who discards 1 and enacts the final tile face up \u2014 a Liberal policy this time.",
+                "A few rounds later, a Fascist policy gets enacted, unlocking a Presidential power: the current President uses it to secretly investigate one player's party membership.",
+                "As Fascist policies accumulate on the board, tension rises \u2014 players grow suspicious of governments that keep passing Fascist tiles.",
+                "The game ends abruptly when Hitler is nominated and elected Chancellor after 3 Fascist policies are already enacted \u2014 an instant Fascist win, even though the Liberals had enacted several policies of their own."
+            ]
+        }
+    },
+    {
+        "id": "dobble-spot-it",
+        "category": "Modern Party Games",
+        "title": "Dobble (Spot It!)",
+        "origin": "Global",
+        "players": "2-8",
+        "deck": "Custom round deck",
+        "summary": "A fast-paced symbol-matching game.",
+        "rules": {
+            "objective": "Be the fastest player to spot the single matching symbol between your card and the center card to collect the most cards.",
+            "setup": [
+                "Deal exactly one card face down to each player.",
+                "Place the rest of the deck face up in the center of the table."
+            ],
+            "gameplay": [
+                "On 'Go', all players flip their cards face up simultaneously.",
+                "Every single card in the custom deck shares exactly one matching symbol with every other card in the deck (though it may be a different size).",
+                "Players rapidly scan their card and the center card. The first person to spot the match calls the symbol out loud and grabs the center card, placing it on top of their personal pile.",
+                "The center pile now reveals a new top card, and all players must now try to match their new top card with the new center card."
+            ],
+            "winning": "The game ends when the center deck is completely depleted. The player who has accumulated the most cards in their pile wins.",
+            "walkthrough": [
+                "Four players are each dealt one card face down; the rest of the deck sits face up in a stack in the center.",
+                "On 'Go!' everyone flips their card simultaneously \u2014 one player has a card showing a Snowman, Cactus, and Ghost; the center card shows a Cactus, Sun, and Anchor.",
+                "The first player to spot the shared symbol (the Cactus) shouts it out and grabs the center card, stacking it on their personal pile.",
+                "The center pile's new top card is revealed, and everyone immediately starts scanning for the one symbol it shares with their own current top card.",
+                "This continues at a rapid pace, card after card, with players racing each other on every single reveal.",
+                "Once the entire center deck has been claimed, whoever has the tallest personal pile wins the game."
+            ]
+        }
+    },
+    {
+        "id": "what-do-you-meme",
+        "category": "Modern Party Games",
+        "title": "What Do You Meme?",
+        "origin": "Global",
+        "players": "3-20+",
+        "deck": "Custom deck",
+        "summary": "A party game for the social media generation.",
+        "rules": {
+            "objective": "Submit the funniest caption card to perfectly match the displayed photo meme and score points.",
+            "setup": [
+                "Deal 7 caption cards to each player.",
+                "Designate one player to be the rotating judge for the first round."
+            ],
+            "gameplay": [
+                "The judge selects a Photo card from the picture deck and places it on the easel for everyone to clearly see.",
+                "All other players look at the 7 text captions in their hand, choose the one they think makes the funniest meme when paired with the photo, and pass it face down to the judge.",
+                "The judge shuffles the submitted captions and reads them aloud, presenting each one alongside the photo.",
+                "The judge selects the combination they find the most amusing."
+            ],
+            "winning": "The player whose caption was chosen wins the Photo card (1 point). All players draw back up to 7 cards, and the judge role moves to the left. The first player to reach a predetermined score wins.",
+            "walkthrough": [
+                "Five players are each dealt 7 caption cards. One player is designated the first rotating judge.",
+                "The judge flips a Photo card onto the easel \u2014 an awkward stock photo of a cat staring blankly.",
+                "Every other player scans their 7 captions and picks the one they think pairs funniest with that photo, passing it face down to the judge.",
+                "The judge shuffles the submissions and reads each caption aloud next to the photo, one at a time, building suspense.",
+                "The judge picks their favorite pairing and awards that player the Photo card, worth 1 point.",
+                "All players draw back up to 7 captions, the judge role passes to the next player, and rounds continue until someone reaches the agreed winning score."
+            ]
+        }
+    },
+    {
+        "id": "munchkin",
+        "category": "Modern Party Games",
+        "title": "Munchkin",
+        "origin": "Global",
+        "players": "3-6",
+        "deck": "Custom deck",
+        "summary": "A satirical card game simulating a dungeon crawl without the roleplaying.",
+        "rules": {
+            "objective": "Defeat monsters and grab loot to become the first player to reach Level 10.",
+            "setup": [
+                "Everyone starts as a Level 1 human with no class.",
+                "Deal 4 Door cards and 4 Treasure cards to each player.",
+                "Players may equip armor, weapons, and classes from their initial hand."
+            ],
+            "gameplay": [
+                "On your turn, 'Kick Open the Door' by drawing the top Door card face up.",
+                "If it's a monster, you must fight it. Compare your total combat strength (your Level + Gear bonuses) to the monster's strength.",
+                "If your strength is higher, you kill it, gain a Level, and draw Treasure. If it's lower, you must ask another player for help (bribing them with treasure) or attempt to 'Run Away' by rolling a dice.",
+                "Other players can backstab you by playing cards to buff the monster or curse you during combat."
+            ],
+            "winning": "The first player to reach Level 10 strictly by killing a monster (or using a card that explicitly allows the winning level) wins the game.",
+            "walkthrough": [
+                "Four players start as Level 1 humans with no class, each dealt 4 Door cards and 4 Treasure cards to build their starting gear.",
+                "On his turn, Ravi 'Kicks Open the Door,' flipping the top Door card \u2014 it's a monster, a Snarling Slime.",
+                "He compares his total combat strength (his Level plus equipped gear bonuses) against the monster's \u2014 his strength is higher, so he defeats it, gains a Level, and draws a Treasure card as a reward.",
+                "On a later turn, another player draws a much tougher monster and is losing the fight. She bribes Ravi with a piece of Treasure to help her fight, boosting her combined strength enough to win.",
+                "Meanwhile, a rival player plays a curse card against Ravi mid-combat just to sabotage his odds out of spite.",
+                "After many turns of leveling up through victories, Ravi finally kills a monster that pushes him to Level 10, winning the game outright."
+            ]
+        }
+    },
+    {
+        "id": "bears-vs-babies",
+        "category": "Modern Party Games",
+        "title": "Bears vs Babies",
+        "origin": "Global",
+        "players": "2-5",
+        "deck": "Custom deck",
+        "summary": "Build magnificent monsters to go to war with awful babies.",
+        "rules": {
+            "objective": "Build strong monsters to defeat armies of babies and score points.",
+            "setup": [
+                "Deal 5 cards to each player.",
+                "Separate the deck into 3 specific draw piles on the playmat."
+            ],
+            "gameplay": [
+                "On your turn, take actions (draw cards or play cards). You play cards to build Frankenstein-style monsters using a head, body, arms, and legs. Monsters are categorized by land, sea, or air.",
+                "Whenever anyone draws a Baby card, it is immediately placed in the center to build the Baby Army (also categorized by land, sea, or air).",
+                "Instead of building, you can use your turn to 'Provoke' a specific type of Baby Army (e.g., provoke the Sea Babies).",
+                "When provoked, the babies attack. Any player with monsters matching that type must fight. If a player's monsters have a higher combined strength than the babies, they defeat them and eat them for points."
+            ],
+            "winning": "If the babies' strength is higher, they destroy your monsters. The game ends when all cards are drawn. The player who has eaten the most babies (scored the most points) wins.",
+            "walkthrough": [
+                "Three players are each dealt 5 cards, with the deck split into 3 draw piles on the shared playmat.",
+                "On her turn, Leah draws a Body card and a Head card, then plays them together to start building a Land monster.",
+                "On a later turn, another player draws a Baby card, which is placed immediately into the center to grow the Baby Army's Land contingent.",
+                "Once Leah has built a monster with a strong combined strength, she uses her turn to Provoke the Land Babies instead of building further.",
+                "Every player with a Land monster must now fight; Leah's monster's strength exceeds the assembled Baby Army's strength, so she defeats and 'eats' them, scoring points.",
+                "Play continues until the deck runs dry; whoever has eaten the most babies across all the fights is declared the winner."
+            ]
+        }
+    }
+]

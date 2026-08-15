@@ -1,0 +1,414 @@
+[
+    {
+        "id": "spades",
+        "category": "Strategy & Trick-Taking",
+        "title": "Spades",
+        "origin": "Global (USA)",
+        "players": "4 (in partnerships)",
+        "deck": "Standard 52-card",
+        "summary": "A highly strategic partnership game where Spades are always the trump suit.",
+        "rules": {
+            "objective": "Work with your partner to accurately bid and win tricks to be the first team to reach 500 points.",
+            "setup": [
+                "Players sit across from their partners.",
+                "The dealer shuffles and deals 13 cards to each player.",
+                "Determine partnerships and the first dealer (often by high card draw)."
+            ],
+            "gameplay": [
+                "Starting to the dealer's left, each player evaluates their hand and bids the exact number of tricks they expect to win (from 0/Nil to 13). Partner bids are added together.",
+                "The player to the dealer's left leads the first trick. Players must follow suit if they can.",
+                "If a player cannot follow suit, they may play a Spade (which trumps all other suits) or discard another suit.",
+                "Spades cannot be led until they have been 'broken' (played previously when someone couldn't follow suit).",
+                "Some house rules allow a 'Nil' bid (0 tricks) for a bonus, or a 'Blind Nil' bid before looking at your hand for an even bigger risk/reward."
+            ],
+            "winning": "Teams score 10 points for every trick bid, and 1 point for every extra trick (a 'sandbag'). Accumulating 10 sandbags results in a 100-point penalty. The first team to reach 500 points wins.",
+            "walkthrough": [
+                "Alice and Carol are partners against Bob and Dan. Alice deals 13 cards to each player.",
+                "Looking at her hand of four Spades and two Aces, Alice bids 4. Bob bids 3, Carol bids 2 (their team total is now 6), and Dan bids 3.",
+                "Bob, to the dealer's left, leads the 7 of Clubs. Everyone follows suit; Alice wins the trick with the Ace of Clubs and leads next.",
+                "Later, Dan has no Diamonds left when Diamonds are led, so he plays a Spade to trump the trick and win it \u2014 this 'breaks' Spades, so Spades can now be led by anyone.",
+                "After all 13 tricks are played, Alice and Carol won exactly 6 tricks (matching their combined bid) and score 60 points. Bob and Dan only won 4 of their bid 6, so they lose 60 points instead of gaining any.",
+                "Play continues over several hands, tracking cumulative score, until one team crosses 500 points."
+            ]
+        }
+    },
+    {
+        "id": "hearts",
+        "category": "Strategy & Trick-Taking",
+        "title": "Hearts",
+        "origin": "Global",
+        "players": "4",
+        "deck": "Standard 52-card",
+        "summary": "An evasion-based trick-taking game where players want to score the lowest possible points.",
+        "rules": {
+            "objective": "Avoid winning tricks that contain Hearts or the Queen of Spades, as they give you penalty points.",
+            "setup": [
+                "Deal 13 cards to each player.",
+                "Before the first trick, each player selects 3 cards to pass to an opponent (direction changes each round: left, right, across, no pass)."
+            ],
+            "gameplay": [
+                "The player holding the 2 of Clubs must lead it to start the first trick. Players must follow suit if possible.",
+                "The highest card of the led suit wins the trick. There is no trump suit.",
+                "Players cannot lead with a Heart until Hearts have been 'broken' (played when someone couldn't follow suit).",
+                "If a player manages to collect ALL 13 Hearts and the Queen of Spades, they 'Shoot the Moon', scoring 0 while giving all opponents 26 penalty points.",
+                "On the very first hand the pass direction is to the left; it then rotates left, right, across, and 'no pass' before repeating."
+            ],
+            "winning": "Hearts are worth 1 penalty point each; the Queen of Spades is worth 13. The game ends when one player reaches 100 points. The player with the lowest score at that time wins.",
+            "walkthrough": [
+                "Four players are dealt 13 cards each. Before play, everyone selects 3 unwanted cards (often high Hearts or the Queen of Spades) and passes them to the player on their left.",
+                "Whoever holds the 2 of Clubs after the pass leads it to open the first trick.",
+                "Players follow suit if they can; a player out of Clubs discards a card from another suit \u2014 often unloading a dangerous card like the Queen of Spades if they can't take the trick.",
+                "The highest card of the suit led wins the trick and its winner leads next. Hearts cannot be led until a Heart has already been discarded ('broken') in an earlier trick.",
+                "At the end of the hand, each Heart collected is worth 1 penalty point and the Queen of Spades is worth 13. A player who impossibly manages to collect every Heart and the Queen ('Shoot the Moon') instead scores 0 and hands 26 points to every opponent.",
+                "Hands continue until someone's total reaches 100; the player with the lowest score at that point wins."
+            ]
+        }
+    },
+    {
+        "id": "cribbage",
+        "category": "Strategy & Trick-Taking",
+        "title": "Cribbage",
+        "origin": "United Kingdom",
+        "players": "2",
+        "deck": "Standard 52-card + Cribbage Board",
+        "summary": "A classic pub game of card combinations and mathematical 'pegging' on a wooden board.",
+        "rules": {
+            "objective": "Be the first player to score 121 points through playing cards and forming combinations in your hand.",
+            "setup": [
+                "Deal 6 cards to each player.",
+                "Each player chooses 2 cards to discard face down into the 'crib', which belongs to the dealer. Both players now have 4 cards.",
+                "The non-dealer cuts the deck, and the dealer flips the top card (the 'Starter')."
+            ],
+            "gameplay": [
+                "Pegging: Players take turns playing one card face up, stating the running total of the cards played. The total cannot exceed 31. Points are scored during play for hitting exactly 15 or 31, or for making pairs and runs.",
+                "Counting: Once all cards are played, players count the points in their hands, using the Starter card as a shared 5th card.",
+                "Points are awarded for any combinations of cards adding up to exactly 15, as well as pairs, runs, and flushes. The dealer then counts the crib.",
+                "Scoring combos to remember: 15s and pairs score during both pegging and counting; runs of 3+ consecutive cards and 4-card flushes (5 with the Starter) only score during counting."
+            ],
+            "winning": "Points are tracked by moving pegs along a Cribbage board. The game ends the exact moment a player's peg crosses the 121-point finish line.",
+            "walkthrough": [
+                "Dealer deals 6 cards to each of the two players. Both discard 2 cards face down into the crib (which the dealer will score later), leaving 4 cards each.",
+                "The non-dealer cuts the deck and the dealer turns up the Starter card \u2014 say, the 5 of Hearts. If it's a Jack, the dealer immediately pegs 2 points ('his heels').",
+                "Pegging begins: the non-dealer plays a 6, calling '6'. The dealer plays another 6 for a pair, calling '12' and pegging 2 points for the pair.",
+                "Play continues, each player adding a card and announcing the running total, which can never exceed 31. Hitting exactly 15 or exactly 31 scores 2 points on the spot.",
+                "Once both hands are exhausted, each player counts their 4 cards plus the shared Starter, scoring all 15-combinations, pairs, runs, and 4-card flushes. The dealer counts last, then counts the crib as a bonus hand.",
+                "Pegs move around the Cribbage board after every score. Whoever's peg crosses 121 first wins immediately, even mid-count."
+            ]
+        }
+    },
+    {
+        "id": "canasta",
+        "category": "Drafting & Collection",
+        "title": "Canasta",
+        "origin": "Uruguay",
+        "players": "4 (in partnerships)",
+        "deck": "Two 52-card decks + Jokers",
+        "summary": "A highly strategic rummy variant focused on building massive 7-card melds.",
+        "rules": {
+            "objective": "Score points by melding sets of cards of the same rank, specifically trying to form 'Canastas' (melds of 7 or more cards).",
+            "setup": [
+                "Deal 11 cards to each player.",
+                "Place the remaining deck in the center and flip one card to start the discard pile.",
+                "All Jokers and 2s are Wild cards. 3s have special rules depending on their color."
+            ],
+            "gameplay": [
+                "On your turn, draw the top card from the deck OR pick up the entire discard pile (if you have two natural cards in your hand matching its top card).",
+                "Meld cards face up on the table. Melds must contain at least three cards of the same rank (e.g., three 8s).",
+                "You and your partner build on the same shared melds. A meld of 7 or more cards is a Canasta.",
+                "End your turn by discarding one card.",
+                "A 'natural' Canasta (no wild cards) scores more bonus points than a 'mixed' Canasta (containing Jokers or 2s)."
+            ],
+            "winning": "To 'go out' and end the round, your team must have at least one completed Canasta. The first team to accumulate 5,000 points across multiple rounds wins.",
+            "walkthrough": [
+                "Two partnerships of two are dealt 11 cards each; the rest forms the draw pile with one card flipped to start discards.",
+                "On her turn, Priya draws a card. Because the discard pile's top card matches a natural pair already in her hand, she could instead take the whole pile \u2014 but she draws instead this turn.",
+                "Priya lays down three 8s as a new meld on the table, which her partner can add to on future turns.",
+                "Several turns later, their 8-meld has grown to seven cards, becoming a Canasta \u2014 worth a large bonus at scoring time.",
+                "Priya discards a low card to end her turn. Play passes to the right until a player 'goes out' by playing all their cards, which is only allowed once their team has at least one completed Canasta.",
+                "Scores are tallied \u2014 melded cards, Canasta bonuses, and penalties for cards left in hand \u2014 and added to a running team total; 5,000 points wins the game."
+            ]
+        }
+    },
+    {
+        "id": "war",
+        "category": "Casual & Family",
+        "title": "War",
+        "origin": "Global",
+        "players": "2",
+        "deck": "Standard 52-card",
+        "summary": "A purely luck-based card game perfect for young children.",
+        "rules": {
+            "objective": "Capture all 52 cards in the deck by playing higher-ranking cards than your opponent.",
+            "setup": [
+                "Shuffle and deal the entire deck evenly, so each player has a face-down stack of 26 cards.",
+                "Players must not look at their cards."
+            ],
+            "gameplay": [
+                "Both players simultaneously flip the top card of their stack face up into the center.",
+                "The player with the higher-ranking card (Aces are high) takes both cards and places them at the bottom of their stack.",
+                "If the cards are of equal rank, it triggers a 'War'. Both players place three cards face down, and a fourth card face up. The higher of the face-up cards wins all the cards on the table.",
+                "If there is another tie, the war repeats."
+            ],
+            "winning": "The game continues until one player has captured all 52 cards, winning the game.",
+            "walkthrough": [
+                "Two players each hold a face-down stack of 26 cards, unseen.",
+                "Both flip their top card at once: Player A reveals a 9, Player B reveals a King. King is higher, so Player B collects both cards and buries them at the bottom of their stack.",
+                "Next flip, both reveal an 8 \u2014 a tie! This triggers 'War': each player deals three cards face down, then a fourth face up.",
+                "Player A's face-up War card is a 4; Player B's is a Queen. Player B wins all ten cards on the table.",
+                "Play continues, flip after flip, sometimes chaining into a second War if another tie occurs.",
+                "Eventually one player's stack runs out entirely while the other holds all 52 cards, ending the game."
+            ]
+        }
+    },
+    {
+        "id": "egyptian-rat-screw",
+        "category": "Casual & Family",
+        "title": "Egyptian Rat Screw (ERS)",
+        "origin": "Global",
+        "players": "2-6",
+        "deck": "Standard 52-card",
+        "summary": "A fast-paced hybrid of War and Slapjack relying on intense reaction speeds.",
+        "rules": {
+            "objective": "Collect all the cards in the deck through face-card challenges and rapid slapping.",
+            "setup": [
+                "Deal the entire deck evenly among all players face down. Players do not look at their cards."
+            ],
+            "gameplay": [
+                "Players take turns rapidly flipping their top card into a central pile.",
+                "If a Face Card or Ace is played, the next player must play a Face Card/Ace within a certain number of tries (J=1, Q=2, K=3, A=4). If they fail, the player who played the face card wins the pile.",
+                "Slapping: At ANY time, if the top two cards on the pile are a 'Double' (e.g., two 5s) or a 'Sandwich' (e.g., 5, 8, 5), the first player to slap the pile wins it.",
+                "If a player slaps incorrectly, they must 'burn' a card by placing their top card at the bottom of the pile."
+            ],
+            "winning": "Even if you run out of cards, you can 'slap in' to get back in the game. The game ends when one player holds all 52 cards.",
+            "walkthrough": [
+                "Three players split the deck evenly and stack their cards face down without looking.",
+                "Players flip their top card one after another into a shared center pile: 4, 9, Jack.",
+                "Because a Jack was just played, the next player has 1 try to play a face card or Ace. They flip a 6 \u2014 no match \u2014 so the player who played the Jack scoops up the entire pile.",
+                "Later in the game, two 7s land back-to-back on the pile \u2014 a 'Double.' The fastest player to slap the pile claims all those cards.",
+                "A player slaps by mistake when there's no valid Double or Sandwich; as a penalty, they burn their own top card to the bottom of the center pile.",
+                "Play continues, with eliminated (out of cards) players still able to slap back in if they're fast enough, until one player has collected the entire 52-card deck."
+            ]
+        }
+    },
+    {
+        "id": "speed",
+        "category": "Casual & Family",
+        "title": "Speed",
+        "origin": "Global",
+        "players": "2",
+        "deck": "Standard 52-card",
+        "summary": "A frantic, simultaneous-play game testing reflexes and quick thinking.",
+        "rules": {
+            "objective": "Be the first player to successfully get rid of all your cards.",
+            "setup": [
+                "Deal 20 cards face down to each player as their draw pile. Each player draws a hand of 5.",
+                "In the center, place two single cards face down side-by-side. Place a 5-card face-down stack on the outside of each single card."
+            ],
+            "gameplay": [
+                "Players simultaneously flip the two single center cards face up.",
+                "There are no turns. Both players rapidly play cards from their 5-card hand onto either of the center piles.",
+                "Cards played must be exactly one rank higher or one rank lower than the top card of the pile (e.g., play a 6 or an 8 on a 7). Suits do not matter. Aces connect to Kings and 2s.",
+                "Players continuously replenish their hand from their draw pile up to 5 cards.",
+                "If both players are stuck, they simultaneously flip one card from the outer 5-card stacks onto the active piles to resume play."
+            ],
+            "winning": "The first player to completely empty their hand and their personal draw pile yells 'Speed!' and wins the game.",
+            "walkthrough": [
+                "Each player sets up a 20-card draw pile and draws a 5-card hand. Two center piles are prepped with a face-down card each, flanked by 5-card sideboards.",
+                "On 'Go,' both players flip the two center cards simultaneously \u2014 say a 6 and a Jack.",
+                "Without waiting for turns, Player A slaps a 7 onto the 6-pile and a 5 onto the same pile moments later, since 5 is one below 6.",
+                "Player B plays a Queen onto the Jack-pile, then a King on top of that.",
+                "Both players keep refilling their hand to 5 cards from their draw pile as they play. When neither can make a legal move, they simultaneously flip one card each from their sideboards onto the center piles to unstick the game.",
+                "The first player to play their very last card from both hand and draw pile shouts 'Speed!' and wins."
+            ]
+        }
+    },
+    {
+        "id": "old-maid",
+        "category": "Casual & Family",
+        "title": "Old Maid",
+        "origin": "Global",
+        "players": "2-8",
+        "deck": "Standard 52-card (minus 1 Queen)",
+        "summary": "A classic pairing game of hot-potato.",
+        "rules": {
+            "objective": "Form and discard pairs of matching cards to avoid being the last person left holding the unmatchable 'Old Maid' card.",
+            "setup": [
+                "Remove exactly one Queen from the deck. The remaining Queen of the same color becomes the unmatchable 'Old Maid'.",
+                "Deal the entire deck evenly to all players."
+            ],
+            "gameplay": [
+                "Players evaluate their hands, pull out any matching pairs (e.g., two 8s), and discard them face up.",
+                "The first player fans out their cards face down and offers them to the player on their left.",
+                "The player to the left randomly blindly draws one card. If it makes a pair in their hand, they discard the pair.",
+                "That player then fans their cards out to the person on their left, and play continues in a circle."
+            ],
+            "winning": "As players empty their hands of all pairs, they are safe and drop out of the circle. The game ends when all pairs are discarded, and the sole loser is the person left holding the Old Maid.",
+            "walkthrough": [
+                "One Queen has been removed from the deck, leaving its mate as the unmatchable Old Maid. Cards are dealt out evenly to four players.",
+                "Each player privately discards any pairs already in their hand \u2014 Maria discards a matching pair of 8s face up.",
+                "Maria fans her remaining cards face down and offers them to the player on her left, who blindly draws one.",
+                "That draw completes a pair for the drawing player, who discards it and is now one card lighter.",
+                "The offering continues around the circle; players who empty their hand of all cards drop out safely.",
+                "Eventually only one card remains uncollected \u2014 the Old Maid \u2014 and whoever is left holding it loses."
+            ]
+        }
+    },
+    {
+        "id": "skip-bo",
+        "category": "Casual & Family",
+        "title": "Skip-Bo",
+        "origin": "Global",
+        "players": "2-6",
+        "deck": "Custom 162-card deck",
+        "summary": "A competitive sequencing game built on the mechanics of Solitaire.",
+        "rules": {
+            "objective": "Be the first player to successfully play all the cards in your personal Stockpile.",
+            "setup": [
+                "Deal 30 cards face down to each player to form their 'Stockpile'. Flip the top card of the stockpile face up.",
+                "Place the remaining cards in the center as a draw pile."
+            ],
+            "gameplay": [
+                "On your turn, draw until you have 5 cards in your hand.",
+                "You play cards into the center to build up to four communal building piles. Piles must be built sequentially from 1 to 12. Skip-Bo cards are wild.",
+                "You can play cards from your hand, your four personal discard piles, or the top of your Stockpile.",
+                "Whenever a building pile reaches 12, it is cleared away.",
+                "End your turn by discarding one card from your hand into one of your four personal discard piles.",
+                "Cards run in sequence only \u2014 you cannot skip numbers within a building pile, though a Skip-Bo wild card can stand in for any needed number."
+            ],
+            "winning": "The game instantly ends the moment a player plays the very last card from their Stockpile onto the center building piles.",
+            "walkthrough": [
+                "Each of 3 players gets a 30-card face-down Stockpile with its top card flipped face up, plus a 5-card hand from the draw pile.",
+                "On his turn, Sam plays his flipped Stockpile card, a 1, onto an empty center building pile to start it, then flips his next Stockpile card.",
+                "Sam continues playing legal cards from his hand and Stockpile \u2014 a 2, then a Skip-Bo card standing in for a 3 \u2014 building the pile up.",
+                "Once a building pile reaches 12, it's cleared to the side, opening space for a new pile.",
+                "Sam ends his turn by discarding one hand card onto one of his four personal discard piles, then draws back up to 5 cards for his next turn.",
+                "The game ends instantly the moment any player plays the last card from their Stockpile onto a building pile."
+            ]
+        }
+    },
+    {
+        "id": "love-letter",
+        "category": "Modern Party Games",
+        "title": "Love Letter",
+        "origin": "Japan",
+        "players": "2-4",
+        "deck": "Custom 16-card deck",
+        "summary": "A micro-game of deduction, risk, and luck using only 16 cards.",
+        "rules": {
+            "objective": "Hold the highest-ranking card at the end of the round, or eliminate all other players, to get your letter to the Princess.",
+            "setup": [
+                "Shuffle the 16 cards. Remove 1 card face down from the game (to prevent perfect card counting).",
+                "Deal exactly 1 card to each player."
+            ],
+            "gameplay": [
+                "On your turn, draw 1 card from the deck, so you now hold 2 cards.",
+                "Choose 1 of the cards to play face up in front of you.",
+                "Immediately resolve the card's effect. (e.g., The Guard lets you guess another player's card to eliminate them; the Baron forces a secret card comparison where the lower card is eliminated; the Handmaid protects you for a round).",
+                "Play continues clockwise until the deck is empty or only one player remains."
+            ],
+            "winning": "If you are the last player standing, or if you hold the highest-ranking card when the deck runs out, you win a token of affection. The first player to collect a set number of tokens wins the game.",
+            "walkthrough": [
+                "Three players are dealt 1 card each after one card is removed from play unseen. Player A holds the Priest, Player B the Guard, Player C the Princess.",
+                "Player A draws a card, bringing his hand to 2 (Priest and King). He chooses to play the Priest, using its effect to secretly peek at Player B's hand.",
+                "Having seen Player B is holding the Guard, Player A now knows a lot about the remaining deck. Play passes to Player B.",
+                "Player B draws, then plays the Guard, guessing Player C is holding the Princess. She's correct \u2014 Player C is eliminated instantly for holding the highest-value card.",
+                "With only two players left, the round continues until the deck runs out or one player is eliminated; the survivor with the higher card scores a token of affection.",
+                "The first player to collect the target number of tokens (based on player count) wins the overall game."
+            ]
+        }
+    },
+    {
+        "id": "the-mind",
+        "category": "Modern Party Games",
+        "title": "The Mind",
+        "origin": "Germany",
+        "players": "2-4",
+        "deck": "Custom 100-card deck (Numbered 1-100)",
+        "summary": "A silent, cooperative experiment in reading your friends' body language.",
+        "rules": {
+            "objective": "Work cooperatively to play cards from everyone's hands into the center in perfect ascending numerical order, without speaking or communicating in any way.",
+            "setup": [
+                "The game is played in Levels. For Level 1, deal 1 card to each player. (Level 2 = 2 cards, Level 3 = 3 cards, etc.).",
+                "The team starts with a set number of 'Lives' and 'Throwing Stars'."
+            ],
+            "gameplay": [
+                "There are NO turns. Everyone holds their cards hidden. You cannot speak, gesture, or signal.",
+                "Whenever a player feels they have the lowest card currently held by anyone at the table, they place it face up in the center.",
+                "If they were correct, play continues. If someone else held a lower card, the game is paused, the team loses 1 Life, and all lower cards are discarded to get back on track.",
+                "Players can vote to use a Throwing Star, which allows everyone to discard their single lowest card."
+            ],
+            "winning": "If the team successfully plays all cards in ascending order, they beat the level. The team wins if they successfully conquer all the levels without losing all their lives.",
+            "walkthrough": [
+                "On Level 3, three players are each dealt 3 cards from the 1-100 deck, and the team has, say, 2 Lives and 1 Throwing Star.",
+                "No one speaks. Everyone stares at their cards, mentally judging how low their lowest card is relative to the pace of play.",
+                "After a tense pause, Player A plays an 18, sensing it's low. It turns out to be correct \u2014 no one else was holding lower.",
+                "A little later, Player B plays a 34, but Player C was actually holding a 29. The team loses a Life, and all remaining cards below 34 are discarded to resync.",
+                "Sensing a wide numeric gap in the group's hands, the team unanimously nods to use their Throwing Star, letting everyone discard their single lowest card safely.",
+                "Play resumes until all cards are laid out in perfect ascending order to clear Level 3 and advance \u2014 or until Lives run out, ending the game."
+            ]
+        }
+    },
+    {
+        "id": "bang",
+        "category": "Modern Party Games",
+        "title": "Bang!",
+        "origin": "Italy",
+        "players": "4-7",
+        "deck": "Custom Deck",
+        "summary": "A spaghetti-western shootout game of hidden roles and crossfire.",
+        "rules": {
+            "objective": "Eliminate rival factions based on your secret role (Sheriff, Deputy, Outlaw, or Renegade).",
+            "setup": [
+                "Deal one secret role card to each player. Only the Sheriff reveals their role.",
+                "Deal a Character card to each player, granting them a unique ability and a set amount of health (bullets).",
+                "Deal cards to each player equal to their health."
+            ],
+            "gameplay": [
+                "On your turn, draw 2 cards from the deck.",
+                "Play as many cards as you want. You can equip weapons to increase your attack range, play Blue cards (like a Mustang) in front of you for permanent effects, or play Brown cards (like a Beer) for instant effects.",
+                "You may only play one 'BANG!' card per turn to shoot another player in range. They lose a life unless they can play a 'Missed!' card.",
+                "End your turn by discarding down to your current health limit."
+            ],
+            "winning": "The Outlaws win if they kill the Sheriff. The Sheriff and Deputies win if they kill all Outlaws and the Renegade. The Renegade wins only if they are the last player alive after killing the Sheriff in a 1-on-1 standoff.",
+            "walkthrough": [
+                "In a 5-player game, roles are dealt secretly: one Sheriff (revealed), two Outlaws, one Deputy, and one Renegade, all hidden except the Sheriff.",
+                "Each player also gets a Character card (e.g., 'Willy the Kid') granting a special ability and starting health equal to their bullets.",
+                "On his turn, the Sheriff draws 2 cards, then plays a Volcanic pistol to extend his range, plus a BANG! card at an Outlaw within range.",
+                "The targeted Outlaw has a 'Missed!' card and plays it to dodge the shot, taking no damage.",
+                "Later, an Outlaw manages to shoot the Sheriff down to 0 health, eliminating him and immediately ending the game in an Outlaw victory \u2014 unless a Deputy avenges him quickly enough in some variants.",
+                "If instead the Sheriff and surviving Deputies eliminate every Outlaw and the Renegade, the law wins; the Renegade only wins by being the sole survivor after finishing off the Sheriff."
+            ]
+        }
+    },
+    {
+        "id": "bridge",
+        "category": "Strategy & Trick-Taking",
+        "title": "Bridge",
+        "origin": "Global",
+        "players": "4 (in partnerships)",
+        "deck": "Standard 52-card",
+        "summary": "The ultimate classic partnership trick-taking game with a complex bidding system.",
+        "rules": {
+            "objective": "Accurately bid on the number of tricks your team can win, then successfully execute the play to fulfill your 'contract' and score points.",
+            "setup": [
+                "Partners sit across from each other (labeled North/South and East/West).",
+                "Deal the entire deck so each player holds 13 cards."
+            ],
+            "gameplay": [
+                "The Auction: Players bid using a strict hierarchy of numbers and suits (Clubs < Diamonds < Hearts < Spades < No Trump). A bid (e.g., '2 Hearts') signifies the team promises to win 6 tricks PLUS the bid number (total 8 tricks) with Hearts as trump. The highest bid becomes the Contract.",
+                "The Play: The partner who first mentioned the trump suit becomes the 'Declarer'. The opponent to their left leads the first trick.",
+                "The Declarer's partner places their entire hand face up on the table (the 'Dummy'). The Declarer now controls both their own hand and the Dummy's hand.",
+                "Players must follow suit. The highest card or highest trump wins the trick."
+            ],
+            "winning": "If the Declarer fulfills the contract by winning the required tricks, their team scores points based on the suit and tricks won. If they fall short, the defending team scores penalty points. Games are typically played in rubbers (best of three games).",
+            "walkthrough": [
+                "North and South are partners against East and West; all four are dealt 13 cards.",
+                "The auction begins: South opens with '1 Heart' (promising at least 6 tricks plus 1 more with Hearts as trump). West passes, North raises to '3 Hearts' showing support, East passes, South bids '4 Hearts', and all pass \u2014 the contract is set at 4 Hearts.",
+                "South, having first bid Hearts, becomes Declarer. West, to Declarer's left, leads the first card.",
+                "North, the Dummy, lays their entire hand face up on the table; South now plays both hands, choosing which card from Dummy to play at each trick.",
+                "Trick by trick, players follow suit where possible; the highest trump or highest card of the led suit wins each trick, with the winner leading next.",
+                "South's side manages to win 10 of the 13 tricks \u2014 fulfilling the contract (6+4) with an overtrick \u2014 and scores accordingly, while East-West would have scored penalty points had South fallen short."
+            ]
+        }
+    }
+]
